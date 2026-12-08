@@ -1,0 +1,6 @@
+customtkinter
+matplotlib
+Pillow
+psycopg2-binary
+python-dotenv
+pyinstaller
